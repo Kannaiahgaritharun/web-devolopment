@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    color: #222;
+}
+
+/* Header */
+
+header{
+    background: #001f5c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h2{
+    font-size: 32px;
+}
+
+/* Container */
+
+.container{
+    width: 80%;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Title */
+
+.container h1{
+    font-size: 60px;
+    color: #001f5c;
+}
+
+.container h3{
+    font-size: 28px;
+    color: #555;
+    margin-top: 10px;
+}
+
+.line{
+    width: 300px;
+    height: 3px;
+    background: #001f5c;
+    margin: 25px auto;
+}
+
+/* Image */
+
+img{
+    width: 100%;
+    max-width: 700px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+/* Intro */
+
+.intro{
+    font-size: 22px;
+    line-height: 1.8;
+    margin-top: 30px;
+}
+
+/* Sections */
+
+section{
+    margin-top: 50px;
+}
+
+section h2{
+    font-size: 38px;
+    color: #001f5c;
+    margin-bottom: 20px;
+}
+
+section p{
+    font-size: 22px;
+    line-height: 1.8;
+}
+
+/* List */
+
+ul{
+    text-align: left;
+    margin-top: 20px;
+    padding-left: 40px;
+}
+
+ul li{
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* Quote */
+
+.quote{
+    background: #eef3fb;
+    padding: 30px;
+    border-radius: 15px;
+    font-size: 28px;
+    font-style: italic;
+    margin-top: 20px;
+}
+
+/* Footer */
+
+footer{
+    background: #001f5c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 24px;
+}
